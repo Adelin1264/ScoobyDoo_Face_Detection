@@ -1,0 +1,11 @@
+
+path: C:\Users\adeha\Desktop\CAVA\Teme\Tema2\datasets\scooby_yolo
+train: images/train
+val: images/val
+
+names:
+  0: fred
+  1: velma
+  2: daphne
+  3: shaggy
+  4: unknown

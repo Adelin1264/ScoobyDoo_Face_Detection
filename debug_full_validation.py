@@ -6,7 +6,7 @@ import os
 from glob import glob
 
 # --- CONFIGURATION ---
-VALIDATION_DIR = "validare/validare"
+VALIDATION_DIR = "testare/testare"
 MODEL_PATH = "models/scooby_model_v2.pth" # Using V2 model
 PATCH_SIZE = 48
 STRIDE = 10         # Step size (smaller = slower but more accurate)

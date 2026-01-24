@@ -1,25 +1,42 @@
-Your project should include a README file containing the following information:
+1. Libraries required to run the project:
 
-1. the libraries required to run the project including the full version of each library.
+numpy==1.24.3
+opencv_python==4.8.0.74
+torch==2.0.1
+torchvision==0.15.2
+ultralytics==8.0.196
+scikit_learn==1.3.0
+matplotlib==3.7.2
 
-Example:
+Note: The code is compatible with most recent versions of these libraries. The versions above are indicative.
+GPU support (CUDA) is highly recommended for faster inference and training, but CPU execution is supported.
 
-numpy==1.15.4
-opencv_python==4.1.1.26
-scikit_image==0.15.0
-tensorflow_gpu==1.12.0
-Pillow==7.0.0
-scikit_learn==0.22.1
-skimage==0.0
-tensorflow==2.1.0
+2. How to run your code and where to look for the output files.
 
-2. how to run your code and where to look for the output files.
+The project is structured into three main tasks: 
+- Task 1: Face Detection (CNN + Sliding Window)
+- Task 2: Character Recognition (Pipeline: Detection -> Classification)
+- Bonus: Face Detection & Recognition using YOLOv8
 
+--- RUNNING INFERENCE (Generating Solutions) ---
 
-Here is an example of how to run your code. You can use your own explanation as long as an external user can understand how to run it.
+To generate the submission files (npy files) for the test set (folder 'testare/testare'):
 
-Example:
+a) Task 1 (Face Detection)
+   Script: testare_task1.py
+   Command: python testare_task1.py
+   Output: evaluare/fisiere_solutie/342_Circiumaru_Adelin_v2/task1/
+           (Generates detections_all_faces.npy, scores_all_faces.npy, file_names_all_faces.npy)
 
-script: RunProject.py
-function: run_project(input_folder_name), where input_folder_name is the path to the folder containing the images 
-output: the output path is 331_Alexe_Bogdan/task1 and 331_Alexe_Bogdan/task2
+b) Task 2 (Character Recognition)
+   Script: testare_task2.py
+   Command: python testare_task2.py
+   Output: evaluare/fisiere_solutie/342_Circiumaru_Adelin_v2/task2/
+           (Generates .npy files for each character: fred, velma, daphne, shaggy)
+
+c) Bonus (YOLOv8)
+   Script: testare_bonus_yolo.py
+   Command: python testare_bonus_yolo.py
+   Output: evaluare/fisiere_solutie/342_Circiumaru_Adelin_v2/bonus/
+           (Generates subfolders 'task1' and 'task2' with respective .npy files)
+
